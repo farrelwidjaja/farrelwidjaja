@@ -4,7 +4,7 @@
 
 **IT Infrastructure · Network & Cloud** — Bandung, Indonesia
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-farrelwidjaja.vercel.app-FF7A1A?style=for-the-badge&logo=vercel&logoColor=white)](https://farrelwidjaja.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-farrel--portfolio--delta.vercel.app-FF7A1A?style=for-the-badge&logo=vercel&logoColor=white)](https://farrel-portfolio-delta.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A0A0A?style=for-the-badge&logo=linkedin&logoColor=FF7A1A)](https://www.linkedin.com/in/farrelwidjaja)
 [![Email](https://img.shields.io/badge/Email-farrel.widjaja141206%40gmail.com-0A0A0A?style=for-the-badge&logo=gmail&logoColor=FF7A1A)](mailto:farrel.widjaja141206@gmail.com)
 
@@ -82,13 +82,13 @@ $ cat ~/now.txt
 
 | Project | What it is | Stack |
 | --- | --- | --- |
+| [SUSPECT](https://github.com/farrelwidjaja/suspect) | Anti-scam game with on-device AI — [live demo](https://suspect-sigma.vercel.app) | On-device AI |
 | [cisco-network-topology-simulation](https://github.com/farrelwidjaja/cisco-network-topology-simulation) | Enterprise campus network — 3 floors, 4 departments, designed to support 3,500+ hosts | Cisco IOS · OSPF Area 5 · VLSM · ACL |
 | [rels-laundry](https://github.com/farrelwidjaja/rels-laundry) | Cloud-native laundry POS with WhatsApp bot | Docker · multi-tier |
 | [break-and-catch](https://github.com/farrelwidjaja/break-and-catch) | CI/CD pipeline security — test engineering, secret scan, attested deploys | GitHub Actions · Docker |
 | [OreOdyssey](https://github.com/farrelwidjaja/OreOdyssey) | Android mining/crafting game with progression and save system | Kotlin |
 | [sql-database-queries-fundamentals](https://github.com/farrelwidjaja/sql-database-queries-fundamentals) | Relational database architecture, 3NF, query optimization | SQL · Oracle |
 | [fast-food-classifier-yolo11](https://github.com/farrelwidjaja/fast-food-classifier-yolo11) | Food image classifier | YOLO11 · Python |
-
 | TiketKu | Cloud ticketing platform — app isolation, RLS, Docker Compose, metrics endpoint | React · Node · PostgreSQL · Docker |
 | Royal Recruite | Motorcycle community platform — chapters, events, membership cards, forum | PHP · MySQL |
 | AsetKu | Asset management web app for small teams | Web · Supabase |
@@ -107,13 +107,12 @@ $ cat ~/now.txt
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=farrelwidjaja&bg_color=050508&color=E8E3D9&line=FF7A1A&point=FF7A1A&area=true&hide_border=true" alt="Contribution graph" width="100%" />
 
 </div>
 
 ### `> contact`
 
-Bandung, Indonesia · [Portfolio](https://farrelwidjaja.vercel.app) · [LinkedIn](https://www.linkedin.com/in/farrelwidjaja) · farrel.widjaja141206@gmail.com
+Bandung, Indonesia · [Portfolio](https://farrel-portfolio-delta.vercel.app) · [LinkedIn](https://www.linkedin.com/in/farrelwidjaja) · farrel.widjaja141206@gmail.com
 
 ```text
 $ git push origin main
